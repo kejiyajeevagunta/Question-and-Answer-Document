@@ -1,0 +1,27 @@
+<!-- templates/result.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Model Answer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Model Answer</h1>
+
+        <h3>Context:</h3>
+        <p>{{ context }}</p>
+
+        <h3>Question:</h3>
+        <p><strong>{{ question }}</strong></p>
+
+        <hr>
+
+        <h3>Answer:</h3>
+        <p class="answer">{{ answer }}</p>
+
+        <a href="{{ url_for('main.index') }}">← Ask another question</a>
+    </div>
+</body>
+</html>

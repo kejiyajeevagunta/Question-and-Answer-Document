@@ -1,0 +1,28 @@
+<!-- templates/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Q&A Document Model</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Q&A Based Document Model</h1>
+        <p class="description">
+            This app uses a pretrained model (<strong>deepset/roberta-base-squad2</strong>)
+            to answer questions based on document context.
+        </p>
+
+        <form method="POST">
+            <label for="context">Enter your document (context):</label>
+            <textarea id="context" name="context" rows="6" placeholder="Paste your text or paragraph here..." required></textarea>
+
+            <label for="question">Ask a question about the document:</label>
+            <input id="question" name="question" type="text" placeholder="Type your question..." required>
+
+            <button type="submit">Get Answer</button>
+        </form>
+    </div>
+</body>
+</html>
